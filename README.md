@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kushal7820/kushal7820-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kushal7820/kushal7820-DSA/tree/master/0027-remove-element) |
 | [0041-first-missing-positive](https://github.com/kushal7820/kushal7820-DSA/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/kushal7820/kushal7820-DSA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/kushal7820/kushal7820-DSA/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/kushal7820/kushal7820-DSA/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/kushal7820/kushal7820-DSA/tree/master/0088-merge-sorted-array) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/kushal7820/kushal7820-DSA/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kushal7820/kushal7820-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kushal7820/kushal7820-DSA/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/kushal7820/kushal7820-DSA/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/kushal7820/kushal7820-DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kushal7820/kushal7820-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/kushal7820/kushal7820-DSA/tree/master/0189-rotate-array) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kushal7820/kushal7820-DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/kushal7820/kushal7820-DSA/tree/master/0042-trapping-rain-water) |
 | [0682-baseball-game](https://github.com/kushal7820/kushal7820-DSA/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kushal7820/kushal7820-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
@@ -193,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kushal7820/kushal7820-DSA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/kushal7820/kushal7820-DSA/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/kushal7820/kushal7820-DSA/tree/master/0064-minimum-path-sum) |
 | [0509-fibonacci-number](https://github.com/kushal7820/kushal7820-DSA/tree/master/0509-fibonacci-number) |
@@ -204,4 +208,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/kushal7820/kushal7820-DSA/tree/master/0064-minimum-path-sum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/kushal7820/kushal7820-DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
